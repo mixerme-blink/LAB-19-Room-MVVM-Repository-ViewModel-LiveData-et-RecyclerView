@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Room MVVM Demo</string>
+    <string name="hint_title">Titre de la note</string>
+    <string name="hint_description">Description de la note</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="delete_all">Supprimer toutes les notes</string>
+</resources>

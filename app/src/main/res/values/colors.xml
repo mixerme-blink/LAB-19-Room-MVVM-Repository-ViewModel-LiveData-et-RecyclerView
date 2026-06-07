@@ -1,0 +1,10 @@
+<resources>
+    <color name="surface">#FFFFFF</color>
+    <color name="page_background">#F5F7FB</color>
+    <color name="primary">#1D5C8F</color>
+    <color name="primary_dark">#16466E</color>
+    <color name="accent">#D86F45</color>
+    <color name="text_primary">#182230</color>
+    <color name="text_secondary">#667085</color>
+    <color name="line">#D9E0EA</color>
+</resources>
